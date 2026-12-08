@@ -58,3 +58,31 @@ public class Main{
     }
 }     
 
+7. GREATEST OF TWO NUMBERS
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();                                        O/P: 42
+        if(a < b)                                                         45
+            System.out.println(b + " " + "is greater");                   45 is greater
+        else
+            System.out.println(a + " " + "is greater" );
+    }
+}
+
+8. FIND POSITIVE,NEGATIVE OR ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a > 0)
+            System.out.println("Positive");                           O/P: -16
+        else if(a < 0)                                                     Negative
+            System.out.println("Negative");
+        else
+            System.out.println("Zero");
+    }
+}    
