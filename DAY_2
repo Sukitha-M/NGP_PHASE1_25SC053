@@ -85,4 +85,32 @@ public class Main{
         else
             System.out.println("Zero");
     }
-}    
+}
+
+9. DIVISIBLE BY 3 OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: 5
+        int a = sc.nextInt();                                            NOT DIVISIBLE BY 3 AND REMAINDER IS 2
+        if(a % 3 == 0)
+            System.out.println("DIVISIBLE BY 3");
+        else   
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS " + a % 3);
+    }
+} 
+
+10. DIVISIBLE BY 3,5 OR BOTH
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a % 3 == 0 && a %5 == 0)
+            System.out.print("HiHello");                            O/P: 15
+        else if(a % 5 == 0)                                              HiHello
+            System.out.println("Hello");
+        else if(a % 3 == 0)
+            System.out.println("Hi");
+    }
+}  
