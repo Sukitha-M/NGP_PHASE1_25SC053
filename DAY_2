@@ -14,3 +14,13 @@ public class Main{
         System.out.println(a%10);
     }
 }
+
+3. GET FLOAT INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.println(a);
+    }
+}
