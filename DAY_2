@@ -45,3 +45,16 @@ public class Main{
     }
 }       
 
+6. CHECK GIVEN NUMBER EQUALS TO ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: 5
+        int n = sc.nextInt();                                            Not Equal
+        if(n == 0)
+            System.out.println("Equal");
+        else
+            System.out.println("Not Equal");
+    }
+}     
+
