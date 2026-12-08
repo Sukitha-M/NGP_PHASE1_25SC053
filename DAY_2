@@ -1,16 +1,16 @@
 1. BY USING ESCAPE SEQENCE
 public class Main{
     public static void main(String[] args){
-        System.out.println("NGP \"CS\" batch");
+        System.out.println("NGP \"CS\" batch");                    O/P: NGP "CS" batch
     }
-}
+}  
 
 2. UNIT DIGIT
 import java.util.*;
 public class Main{
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
+        Scanner sc = new Scanner(System.in);                       O/P: 1234                         
+        int a = sc.nextInt();                                           4
         System.out.println(a%10);
     }
 }
@@ -19,8 +19,29 @@ public class Main{
 import java.util.*;
 public class Main{
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        float a = sc.nextFloat();
+        Scanner sc = new Scanner(System.in);                        O/P: 2
+        float a = sc.nextFloat();                                        2.0
         System.out.println(a);
     }
 }
+
+4. FORMAT SPECIFIER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.printf("%.2f",a);                                O/P: 123.678                                                                      
+    }                                                                     123.68
+}
+
+5. GET CHARACTER INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: a
+        char c = sc.next().charAt(0);                                    a
+        System.out.println(c);                                    
+    }
+}       
+
