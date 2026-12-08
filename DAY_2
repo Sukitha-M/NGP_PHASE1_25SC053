@@ -139,3 +139,20 @@ public class Main{
             System.out.println(year + " " + "ia not a leap year");
     }
 }  
+
+12. UNIT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int u = sc.nextInt();
+        if(u <= 100)
+        System.out.println("Rs: " +u*100 + "/unit");
+        else if(u <= 200)
+        System.out.println("Rs: " + (1000 + ((u - 100) * 15)) + "/unit");
+        else if(u <= 300)
+        System.out.println("Rs: " + (2500+ ((u - 200) * 20)) + "/unit");
+        else if(u <= 400)
+        System.out.println("Rs: " + (4500 + ((u - 300) * 25)) + "/unit");
+    }
+}  
