@@ -162,10 +162,49 @@ public class Main{
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int sum = 0;
+        int d
         while(n!=0){
-            int d = n % 10;                                                 O/P: 123
-            n = n/10;                                                            6
-            sum= sum +d;
+            d = n % 10;
+            sum = sum +d;                                                      O/P: 123
+            n = n/10;                                                               6
+        }
+        System.out.println(sum);
+    }
+}
+
+11. REVERSE OF A DIGIT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans=0;
+        int d;
+        while(n!=0){
+            d = n % 10;                                                    O/P: 1234
+            ans = (ans * 10) + d;                                               4321
+            n = n/10;
+            
+        }
+        System.out.println(ans);
+    }
+}
+
+12. OCCURENCE OF A SPECIFIC NUMBER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int o = sc.nextInt();
+        int d;
+        int sum = 0;
+        while(n!=0){
+            d = n%10;                                                      O/P: 1234444
+            if(d == o)                                                          4
+                sum++;                                                          4  
+            n = n/10;
+            
         }
         System.out.println(sum);
     }
