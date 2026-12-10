@@ -1,4 +1,4 @@
-1. COUNT THE NO OF PRIME NUMBER IN A NUMBER: 
+1. COUNT THE NO OF PRIME NUMBER IN A NUMBER
 import java.util.*;
 public class Main{
     public static void main(String[] args){
@@ -16,3 +16,72 @@ public class Main{
         System.out.println(count);
     }
 }
+
+2. PRIME NUMBER OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();                                         O/P: 45
+        int count = 0;                                                     Not prime
+        for(int i = 2;i<=n/2;i++){
+            if(n%i == 0){
+                count = count + 1;
+            }
+        }
+        if(count == 0)
+        System.out.println("prime");
+        else
+        System.out.println("Not prime");
+    }
+}
+
+3. PRIME NUMBER BETWEEN RANGE
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        for(int j = s;j <= e;j++){
+            int count = 0;
+            for(int i = 2;i<=j/2;i++){
+            if(j%i == 0){
+                count = count + 1;
+            }
+        }
+        if(count == 0)
+        System.out.println(j + "is a prime number");
+        else{
+            System.out.println(j + "is not a prime");
+        }
+        }
+    }
+}
+
+O/P:
+2 7
+2 is a prime number
+3 is a prime number
+5 is a prime number
+7 is a prime number
+
+4. PERFECT NUMBER 
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        for(int i = 1;i<=n/2;i++){
+            if(n%i == 0){
+                sum = sum + i;
+            }
+        }
+        if(sum == n){
+            System.out.println("Perfect number");
+        }else
+        System.out.println("Not perfect");
+    }
+}
+
