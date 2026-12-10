@@ -52,10 +52,6 @@ public class Main{
         }
         if(count == 0)
         System.out.println(j + "is a prime number");
-        else{
-            System.out.println(j + "is not a prime");
-        }
-        }
     }
 }
 
@@ -85,7 +81,7 @@ public class Main{
     }
 }
 
-5. PERFECT NUMBER
+5. STRONG NUMBER
 import java.util.*;
 public class Main{
     public static void main(String[] args){
