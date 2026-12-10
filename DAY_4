@@ -1,0 +1,284 @@
+1. COUNT THE NO OF PRIME NUMBER IN A NUMBER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                          O/P: 123457
+        int n = sc.nextInt();                                              4
+        int count = 0;
+        int d;
+        while(n!=0){
+            d = n % 10;
+            if(d == 2 || d == 3 || d == 5 ||d == 7){
+                count = count + 1;
+            }
+            n = n/10;
+        }
+        System.out.println(count);
+    }
+}
+
+2. PRIME NUMBER OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();                                         O/P: 45
+        int count = 0;                                                     Not prime
+        for(int i = 2;i<=n/2;i++){
+            if(n%i == 0){
+                count = count + 1;
+            }
+        }
+        if(count == 0)
+        System.out.println("prime");
+        else
+        System.out.println("Not prime");
+    }
+}
+
+3. PRIME NUMBER BETWEEN RANGE
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        for(int j = s;j <= e;j++){
+            int count = 0;
+            for(int i = 2;i<=j/2;i++){
+            if(j%i == 0){
+                count = count + 1;
+            }
+        }
+        if(count == 0)
+        System.out.println(j + "is a prime number");
+        else{
+            System.out.println(j + "is not a prime");
+        }
+        }
+    }
+}
+
+O/P:
+2 7
+2 is a prime number
+3 is a prime number
+5 is a prime number
+7 is a prime number
+
+4. PERFECT NUMBER 
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        for(int i = 1;i<=n/2;i++){
+            if(n%i == 0){
+                sum = sum + i;
+            }
+        }
+        if(sum == n){
+            System.out.println("Perfect number");
+        }else
+        System.out.println("Not perfect");
+    }
+}
+
+5. PERFECT NUMBER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x = n;
+        int d;
+        int sum = 0;
+        while(n!=0){
+            d = n% 10;
+            int fact =1;
+            for(int i = 1 ;i<=d;i++){                                          O/P: 123
+                fact = fact * i;                                                    123 is not a strong number
+            }
+            sum = sum + fact;
+            n = n/10;
+            
+        }
+        if(x == sum){
+            System.out.println(x + " is a strong number");
+        }else{
+            System.out.println(x + "is not a strong number");
+        }
+    }
+}
+
+4. ARMSTRONG OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count  = 0;
+        int sum = 0;
+        int temp= n;
+        int d;
+        while(n!= 0){
+            n = n/10;
+            count = count + 1;                                              O/P: 153                        
+        }                                                                        amstrong
+        n = temp;
+        while(n!= 0){
+            d = n% 10;
+            sum = sum + (int)Math.pow(d,count);
+            n = n/10;
+        }
+        if(sum == temp){
+            System.out.println("amstrong");
+        }else{
+            System.out.println("not amstrong");
+        }
+    }
+}
+
+6.PALINDROME OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                               O/P: 143
+        int n = sc.nextInt();                                                   Not Palindrome
+        int x = n;
+        int d;
+        int ans = 0;
+        while(n!=0){
+            d = n%10;
+            ans = ans*10 + d;
+            n = n/10;
+        }
+        if(ans == x){
+            System.out.println("Palindrome");
+        }else
+        System.out.println("Not Palindrome");
+    }
+}
+
+5. PRINT A STAR
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row<n;row++,System.out.println()){
+        for(col = 0;col<n-row - 1;col++)
+        System.out.print(" ");
+        for(col = 0;col<n;col++)
+        System.out.print("*");
+        
+        }
+    }
+}
+O/P:
+5
+    *****
+   *****
+  *****
+ *****
+*****
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row<n;row++,System.out.println()){
+        for(col = 0;col<=row - 1;col++)
+        System.out.print(" ");
+        for(col = 0;col<n;col++)
+        System.out.print("*");
+        }
+    }
+}
+O/P:
+5
+*****
+ *****
+  *****
+   *****
+    *****
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row<n;row++,System.out.println()){
+        for(col = 0;col<n - row;col++)
+        System.out.print("*");
+        for(col = 0;col<=row-1;col++)
+        System.out.print(" ");
+        for(col = 0;col< n - row;col++)
+        System.out.print("*");
+        }
+    }
+}
+O/P:
+5
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row<n;row++,System.out.println()){
+        for(col = 0;col<=row;col++)
+        System.out.print("*");
+        for(col = 0;col<n-row-1;col++)
+        System.out.print(" ");
+        for(col = 0;col<=row;col++)
+        System.out.print("*");
+        }
+    }
+}
+O/P:
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row = 0;row<n-1;row++,System.out.println()){
+        for(col = 0;col<=row;col++)
+        System.out.print("*");
+        }
+        for(row = 0;row<n;row++,System.out.println()){
+        for(col = 0;col<n - row;col++)
+        System.out.print("*");
+        }
+    }
+}
+O/P:
+5
+*
+**
+***
+****
+*****
+****
+***
+**
+*
