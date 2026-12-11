@@ -303,3 +303,26 @@ O/P:
 5
 12 5 6 8 9
 9.00
+
+7. REVERSE A ADJACENT NUMBER
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		for(int i = 0;i<n;i++)
+		    arr[i] = sc.nextInt();
+		    for(int i = 0;i<n-1;i+=2){
+		          int temp = arr[i];
+		          arr[i] = arr[i+1];
+		          arr[i+1] = temp;
+		    }
+		for(int i = 0;i<n;i++)
+		System.out.print(arr[i] + " ");
+	}
+}
+O/P:
+5
+10 20 30 40 50
+20 10 40 30 50
