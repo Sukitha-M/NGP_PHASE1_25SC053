@@ -1,0 +1,49 @@
+1. GET THE STRING INPUT FROM USER AND PRINT IT:
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        System.out.println(s);
+    }
+}
+O/P:
+Hello sukitha
+Hello sukitha
+
+2. RETURN THE LENGTH WITHOUT INBUILT METHOD:
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int c = 0;
+        for(char ch:s.toCharArray()){
+            c++;
+        }
+        System.out.println(c);
+    }
+}
+O/P:
+hello
+5
+
+3. RETURN THE NO OF WORD WITHOUT INBUILT METHOD:
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().trim();
+        int w = 0;
+        for(char ch:s.toCharArray()){
+            if(ch == ' '){
+                w++;
+            }
+        }
+        System.out.println("No of words in string: " + (w+1));
+    }
+}
+O/P:
+ hello hiii
+No of words in string: 2
+
