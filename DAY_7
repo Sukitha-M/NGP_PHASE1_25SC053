@@ -248,3 +248,56 @@ public class Main{
 O/P:
 java programming
 avaj gnimmargorp 
+
+13. APPEND 
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String s2  = sc.nextLine();
+        StringBuilder str = new  StringBuilder(s1);
+        str.append(s2);
+        System.out.print(str);
+    }
+}
+O/P:
+java
+programming
+javaprogramming
+
+14. DELETE THE STRING
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        int st = sc.nextInt();
+        int e = sc.nextInt();
+        StringBuilder str = new  StringBuilder(s1);
+        str.delete(st,e);
+        System.out.print(str);
+    }
+}
+O/P:
+kanishka
+4
+8
+kani
+
+15. DELETE THE SPECIFIC INDEX
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        int i = sc.nextInt();
+        StringBuilder str = new  StringBuilder(s1);
+        str.deleteCharAt(i);
+        System.out.print(str);
+    }
+}
+O/P:
+suki
+2
+sui
