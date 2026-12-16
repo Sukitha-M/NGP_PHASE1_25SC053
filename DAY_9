@@ -141,4 +141,23 @@ O/P:
 50
 SIMPLE INTEREST: 1250.0
 
-7. 
+7. CUBE AND SQUARE:
+import java.util.*;
+public class Main
+{
+    int no;
+    Main(int no){
+        this.no = n;
+    }
+    void display(){
+        System.out.println("SQUARE: "+ no*no);
+        System.out.println("CUBE: " + no*no*no);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    Main obj = new Main(n);
+	    obj.display();
+	}
+}
+
