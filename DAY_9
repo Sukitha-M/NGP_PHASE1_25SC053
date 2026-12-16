@@ -1,0 +1,31 @@
+1. CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    Main(){
+        System.out.println("constructor is working");
+    }
+	public static void main(String[] args) {
+	    Main obj = new Main();
+		System.out.println("Hello World");
+	}
+}
+O/P:
+constructor is working
+Hello World
+
+2. DEFAULT CONSTRUCTOR:
+import java.util.*;
+class Main
+{
+    int rollNo;
+    String name;
+    Main(){
+        System.out.println("Roll No: " + rollNo  + " " + "Name :" + name);
+    }
+	public static void main(String[] args) {
+	    Main obj = new Main();
+	}
+}
+O/P:
+Roll No: 0 Name :null
