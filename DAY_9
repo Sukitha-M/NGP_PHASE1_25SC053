@@ -161,3 +161,57 @@ public class Main
 	}
 }
 
+8. PERFECT SQUARE
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x = 0;
+        for(int i = 1;i<=n/2;i++){
+            if(i*i == n){
+                x = 1;
+                System.out.println("Perfect square");
+                break;
+            }
+        }
+        if(x == 0){
+            System.out.println("Not perfect square");
+        }
+    }
+    public static void main(String[] args){
+        Main obj = new Main();
+        obj.ps();
+    }
+}
+O/P:
+9
+Perfect square
+
+9. PERFECT CUBE:
+import java.util.*;
+class Main{
+    void ps(int n){
+        int x = 0;
+        for(int i = 1;i<=n/2;i++){
+            if(i*i*i == n){
+                x = 1;
+                System.out.println("Perfect cube");
+                break;
+            }
+        }
+        if(x == 0){
+            System.out.println("Not perfect cube");
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main();
+        obj.ps(n);
+    }
+}
+O/P:
+27
+Perfect cube
+
