@@ -109,3 +109,29 @@ public class Main
 O/P:
 2 4 
 Area of rectangle: 8
+
+6. SIMPLE INTEREEST:
+import java.util.*;
+public class Main
+{
+    float interest;
+    float rate;
+    float time;
+    Main(float p,float r,float t){
+        this.interest = p;
+        this.rate = r;
+        this.time = t;
+        
+    }
+    void display(){
+        System.out.println("SIMPLE INTEREST: "+ (interest * rate * time)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    float p = sc.nextFloat();
+	    float r = sc.nextFloat();
+	    float t = sc.nextFloat();
+	    Main obj = new Main(p,r,t);
+	    obj.display();
+	}
+}
