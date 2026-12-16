@@ -29,3 +29,83 @@ class Main
 }
 O/P:
 Roll No: 0 Name :null
+
+3. THIS KEYWORD:
+import java.util.*;
+public class Main
+{
+    int rollNo;
+    String name;
+    Main(int r,String n){
+        this.rollNo= r;
+        this.name=n;
+        System.out.println("Roll No: " + rollNo  + " " + "Name :" + name);
+    }
+  
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int r = sc.nextInt();
+	    String n = sc.nextLine();
+	    Main obj = new Main(r,n);
+	}
+}
+O/P:
+53 sukii
+Roll No: 53 Name : sukii
+
+
+4. COPY CONSTRUTOR:
+import java.util.*;
+public class Main
+{
+    int rollNo;
+    String name;
+    Main(int r,String n){
+        this.rollNo= r;
+        this.name=n;
+    }
+    Main(Main obj){
+        obj.rollNo = 15;
+        obj.name = "Kani";
+    }
+    void display(){
+         System.out.println("Roll No: " + rollNo  + " " + "Name :" + name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int r = sc.nextInt();
+	    String n = sc.nextLine();
+	    Main obj = new Main(r,n);
+	    Main obj2 = new Main(obj);
+	    obj.display();
+	}
+}
+O/P:
+53 suki
+Roll No: 15 Name :Kani
+
+5. AREA OF RECTANGLE:
+import java.util.*;
+public class Main
+{
+    int len;
+    int breadth;
+    Main(int l,int b){
+        this.len = l;
+        this.breadth = b;
+        
+    }
+    void display(){
+        System.out.println("Area of rectangle: "+ (len * breadth));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main obj = new Main(l,b);
+	    obj.display();
+	}
+}
+O/P:
+2 4 
+Area of rectangle: 8
