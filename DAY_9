@@ -135,3 +135,10 @@ public class Main
 	    obj.display();
 	}
 }
+O/P:
+500
+5
+50
+SIMPLE INTEREST: 1250.0
+
+7. 
