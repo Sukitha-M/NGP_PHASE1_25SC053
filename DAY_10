@@ -20,3 +20,151 @@ O/P:
 Silver
 Gold
 
+2. MULTILEVEL INHERITENCE:
+class gparent {
+	void gen1() {
+		System.out.println("Silver");
+	}
+}
+class father extends gparent {
+	void gen2() {
+		System.out.println("Gold");
+	}
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main {
+	public static void main(String[] args) {
+	    System.out.println("MULTILEVEL INHERITENE");
+	    System.out.println("Son's properties");
+		son sc = new son();
+		sc.gen1();
+		sc.gen2();
+		sc.gen3();
+		System.out.println("Father's properties");
+		father sc1 = new father();
+		sc1.gen1();
+		sc1.gen2();
+		System.out.println("GrandFather's properties");
+		gparent sc2 = new gparent();
+		sc2.gen1();
+	}
+}
+O/P:
+MULTILEVEL INHERITENE
+Son's properties
+Silver
+Gold
+diamond
+Father's properties
+Silver
+Gold
+GrandFather's properties
+Silver
+
+3. HIERARCHICAL INHERITENCE:
+import java.util.*;
+class father{
+	void gen2() {
+		System.out.println("Gold");
+	}
+}
+class son extends father{
+    void gen31(){
+        System.out.println("diamond");
+    }
+}
+class daughter extends father{
+    void gen32(){
+        System.out.println("Platinum");
+    }
+}
+public class Main {
+	public static void main(String[] args) {
+	    System.out.println("HIERARCHICAL INHERITENE");
+	    System.out.println("Son's properties");
+		son sc = new son();
+		sc.gen31();
+		sc.gen2();
+		System.out.println("Daughter's properties");
+		daughter sc2 = new daughter();
+		sc2.gen32();
+		sc2.gen2();
+		System.out.println("Father's properties");
+		father sc1 = new father();
+		sc1.gen2();
+	}
+}
+O/P:
+HIERARCHICAL INHERITENE
+Son's properties
+diamond
+Gold
+Daughter's properties
+Platinum
+Gold
+Father's properties
+Gold
+
+4. HYBRID INHERITENCE:
+import java.util.*;
+class gparent{
+    void gen(){
+        System.out.println("Silver");
+    }
+}
+class father extends gparent{
+	void gen2() {
+		System.out.println("Gold");
+	}
+}
+class mother extends father{
+    void gen21(){
+        System.out.println("Cash");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main {
+	public static void main(String[] args) {
+	    System.out.println("HYBRID INHERITENE");
+	    System.out.println("Son's properties");
+		son sc = new son();
+	    sc.gen2();
+		sc.gen();
+		sc.gen3();
+		System.out.println("Mother's properties");
+		mother sc2 = new mother();
+		sc2.gen21();
+		sc2.gen2();
+		sc2.gen();
+		System.out.println("Father's properties");
+		father sc1 = new father();
+		sc1.gen2();
+		sc1.gen();
+		System.out.println("GrandParent properties");
+		gparent sc3 = new  gparent();
+		sc3.gen();
+	}
+}
+O/P:
+HYBRID INHERITENE
+Son's properties
+Gold
+Silver
+diamond
+Mother's properties
+Cash
+Gold
+Silver
+Father's properties
+Gold
+Silver
+GrandParent properties
+Silver
