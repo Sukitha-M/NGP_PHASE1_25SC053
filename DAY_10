@@ -324,3 +324,63 @@ Amount deposited
 Balance after deposit7000.0
 Withdraw successful
 Balance after withdraw 5500.0
+
+9. SUPER KEYWORD WITH VARIABLE:
+class A{
+    int a = 10;
+    void display(){
+        System.out.println("SUPER CLASS");
+    }
+}
+class B extends A{
+    int a = 15;
+    void display(){
+        System.out.println("SUB CLASS");
+        System.out.println(super.a);
+    }
+}
+public class Main{
+    public static void main(String[] args){
+        B obj = new B();
+        obj.display();
+    }
+}
+O/P:
+SUB CLASS
+10
+
+10. SUPER VARIABLE WITH CONSTRUCTOR
+class A{
+    int a = 10;
+    A(){
+        System.out.println("SUPER CLASS CONSTRUCTOR");
+    }
+    void display(){
+        System.out.println("SUPER CLASS");
+    }
+}
+class B extends A{
+    int a = 15;
+    B(){
+        super.display();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display(){
+        System.out.println("SUB CLASS");
+        System.out.println("Super classs variable : " + super.a);
+    }
+}
+public class Main{
+    public static void main(String[] args){
+        B obj = new B();
+        obj.display();
+    }
+}
+O/P:
+SUPER CLASS CONSTRUCTOR
+SUPER CLASS
+SUB CLASS CONSTRUCTOR
+SUB CLASS
+Super classs variable : 10
+
+
