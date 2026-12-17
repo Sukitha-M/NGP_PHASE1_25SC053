@@ -1,1 +1,22 @@
+1. SINGLE INHERITENCE
+class gparent {
+	void gen1() {
+		System.out.println("Silver");
+	}
+}
+class father extends gparent {
+	void gen2() {
+		System.out.println("Gold");
+	}
+}
+public class Main {
+	public static void main(String[] args) {
+		father sc = new father();
+		sc.gen1();
+		sc.gen2();
+	}
+}
+O/P:
+Silver
+Gold
 
