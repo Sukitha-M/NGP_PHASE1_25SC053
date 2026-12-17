@@ -168,3 +168,100 @@ Gold
 Silver
 GrandParent properties
 Silver
+
+5. FINAL VARIABLE WITH CLASS:
+import java.util.*;
+final class gparent {
+	void gen() {
+		System.out.println("Silver");
+	}
+}
+class father extends gparent {
+	void gen2() {
+		System.out.println("Gold");
+	}
+}
+class mother extends father {
+	void gen21() {
+		System.out.println("Cash");
+	}
+}
+class son extends father {
+	void gen3() {
+		System.out.println("diamond");
+	}
+}
+public class Main {
+	public static void main(String[] args) {
+		System.out.println("HYBRID INHERITENE");
+		System.out.println("Son's properties");
+		son sc = new son();
+		sc.gen2();
+		sc.gen();
+		sc.gen3();
+		System.out.println("Mother's properties");
+		mother sc2 = new mother();
+		sc2.gen21();
+		sc2.gen2();
+		sc2.gen();
+		System.out.println("Father's properties");
+		father sc1 = new father();
+		sc1.gen2();
+		sc1.gen();
+		System.out.println("GrandParent properties");
+		gparent sc3 = new  gparent();
+		sc3.gen();
+	}
+}
+O/P:
+cannot inherit from final gparent
+class father extends gparent {
+                     ^
+
+6. FINAL VARIABLE WITH METHOD:
+import java.util.*;
+class A{
+    final void display(){
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("Class B");
+    }
+}
+public class Main{
+    public static void main(String[] args){
+        B sc = new B();
+        sc.display();
+    }
+}
+O/P:
+display() in B cannot override display() in A
+    void display(){
+         ^
+  overridden method is final
+
+7. FINAL VARIABLE WITH VARIABLE:
+import java.util.*;
+class A{
+    void display(){
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("Class B");
+    }
+}
+public class Main{
+    public static void main(String[] args){
+        final int a = 10;
+        a = 20;
+        System.out.println(a);
+    }
+}
+O/P:
+ cannot assign a value to final variable a
+        a = 20;
+        ^
