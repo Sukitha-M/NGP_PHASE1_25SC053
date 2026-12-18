@@ -1,0 +1,82 @@
+1. METHOD OVERLOADING(DIFFERENT NO OF PARAMETER)
+import java.util.*;
+public class Main
+{
+    void add(int a,int b){
+        System.out.println("Add: " +(a+b));
+    }
+    void add(int a,int b,int c){
+        System.out.println("Add three numbers: " + (a+b+c));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    int b = sc.nextInt();
+	    int c = sc.nextInt();
+	    Main m = new Main();
+	    m.add(a,b,c);
+	    m.add(a,b);
+	}
+}
+
+O/P:
+55
+8
+90
+Add three numbers: 153
+Add: 63
+
+2. DIFFERENT TYPE OF PARAMETER:
+import java.util.*;
+public class Main
+{
+    void display(int a,float b){
+        System.out.println(a +  " " + b);
+    }
+    void display(double c,char d){
+        System.out.println(c + " " + d);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    float b = sc.nextFloat();
+	    double c = sc.nextDouble();
+	    char d = sc.next().charAt(0);
+	    Main m = new Main();
+	    m.display(a,b);
+	    m.display(c,d);
+	}
+}
+O/P:
+10
+14.0
+100.00
+c
+10 14.0
+100.0 c
+
+3. DIFFERENT ORDER OF PARAMETER
+import java.util.*;
+public class Main
+{
+    void display(int c,char d){
+        System.out.println(c +  " " + d);
+    }
+    void display(char c,int d){
+        System.out.println(c + " " + d);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int c = sc.nextInt();
+	    char d = sc.next().charAt(0);
+	    Main m = new Main();
+	    m.display(c,d);
+	    m.display(d,c);
+	}
+}
+O/P:
+10
+B
+10 B
+B 10
+
