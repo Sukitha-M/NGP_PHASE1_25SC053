@@ -273,3 +273,28 @@ Area of circle: 140.9546
 Area of Rectangle: 57.85
 Area of Triangle: 24.91
 
+7. ABSTRACT METHOD
+abstract class Vehicle{
+    abstract void start();
+}
+class car extends Vehicle{
+    void start(){
+        System.out.println("Car starts by using key");
+    }
+}
+class bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by selfstart");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        car obj1 = new car();
+        obj1.start();
+        bike obj2 = new bike();
+        obj2.start();
+    }
+}
+O/P:
+Car starts by using key
+Bike starts by selfstart
