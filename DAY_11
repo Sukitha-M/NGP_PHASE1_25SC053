@@ -164,3 +164,112 @@ Enter mark4:
 Student name: Sukitha
 Regiter Number: 53
 Total Marks: 286
+
+5. METHOD OVERRIDING
+class Payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("pin required");
+    }
+}
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("Creadit card payment");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Payment g = new gpay();
+        g.pay();
+        Payment c =  new creditcard();
+        c.pay();
+    }
+}
+O/P:
+pin required
+Creadit card payment
+
+6. AREA CALCULATION BY USING MATHOD OVERRIDING:
+import java.util.*;
+class Shape {
+    Shape(){
+        System.out.println("Shapes are calculated");
+    }
+	void calculateArea() {
+		System.out.println("Area calculation");
+	}
+}
+class circle extends Shape {
+    double rad;
+    circle(double r){
+        this.rad = r;
+    }
+	void calculateArea() {
+		System.out.println("Area of circle: " + (3.14*rad*rad));
+	}
+}
+class Rectangle extends Shape {
+    double l,br;
+    Rectangle(double len,double breadth){
+        this.l = len;
+        this.br = breadth;
+    }
+	void calculateArea() {
+		System.out.println("Area of Rectangle: " + (l*br));
+	}
+}
+class Triangle extends Shape {
+    double ba,he;
+    Triangle(double b,double h){
+        this.ba = b;
+        this.he = h;
+    }
+	void calculateArea() {
+		System.out.println("Area of Triangle: " + (0.5 * ba * he));
+	}
+}
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter radius: ");
+		double r = sc.nextDouble();
+		System.out.println("Enter length: ");
+		double len = sc.nextDouble();
+		System.out.println("Enter breadth: ");
+		double breadth = sc.nextDouble();
+		System.out.println("Enter base: ");
+		double b = sc.nextDouble();
+		System.out.println("Enter height: ");
+	    double h = sc.nextDouble();
+		Shape s = new circle(r);
+		Shape n = new Rectangle(len,breadth);
+		Shape t = new Triangle(b,h);
+		System.out.println("-----Area results-----");
+		s.calculateArea();
+		n.calculateArea();
+		t.calculateArea();
+	}
+}
+O/P:
+Enter radius: 
+6.7
+Enter length: 
+8.9
+Enter breadth: 
+6.5
+Enter base: 
+10.6
+Enter height: 
+4.7
+Shapes are calculated
+Shapes are calculated
+Shapes are calculated
+-----Area results-----
+Area of circle: 140.9546
+Area of Rectangle: 57.85
+Area of Triangle: 24.91
+
