@@ -80,3 +80,87 @@ B
 10 B
 B 10
 
+4. STUDENT MARK BY USING METHOD OVERLOADING
+import java.util.*;
+class Student{
+    String name;
+    int rn;
+    Student(String name,int rn){
+        this.name = name;
+        this.rn = rn;
+    }
+    int calculateTotal(int m1, int m2){
+        return m1+m2;
+    }
+    int calculateTotal(int m1, int m2, int m3){
+       return m1+m2+m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4){
+        return m1+m2+m3+m4;
+    }
+    void display(int total){
+        System.out.println("-----STUDENT DETAILS-----");
+        System.out.println("Student name: " +name);
+        System.out.println("Regiter Number: " +rn);
+        System.out.println("Total Marks: " +total);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.println("Enter student name: ");
+	    String name = sc.nextLine();
+	    System.out.println("Enter register number");
+	    int rn = sc.nextInt();
+	    Student s = new Student(name,rn);
+	    System.out.println("Number of subject: ");
+	    int n = sc.nextInt();
+	    int total = 0;
+	    if(n == 2){
+	        System.out.println("Enter mark1: ");
+	        int m1 = sc.nextInt();
+	        System.out.println("Enter mark2: ");
+	        int m2 = sc.nextInt();
+	        total = s.calculateTotal(m1,m2);
+	    }
+	    else if(n == 3){
+	        System.out.println("Enter mark1: ");
+	        int m1 = sc.nextInt();
+	        System.out.println("Enter mark2: ");
+	        int m2 = sc.nextInt();
+	        System.out.println("Enter mark3: ");
+	        int m3 = sc.nextInt();
+	        total = s.calculateTotal(m1,m2,m3);
+	    }
+	    else if(n == 4){
+	        System.out.println("Enter mark1: ");
+	        int m1 = sc.nextInt();
+	        System.out.println("Enter mark2: ");
+	        int m2 = sc.nextInt();
+	        System.out.println("Enter mark3: ");
+	        int m3 = sc.nextInt();
+	        System.out.println("Enter mark4: ");
+	        int m4 = sc.nextInt();
+	        total = s.calculateTotal(m1,m2,m3);
+	    }
+	    s.display(total);
+	    
+	}
+}
+O/P:
+Enter student name: 
+Sukitha
+Enter register number
+53
+Number of subject: 
+4
+Enter mark1: 
+96
+Enter mark2: 
+98
+Enter mark3: 
+92
+Enter mark4: 
+95
+-----STUDENT DETAILS-----
+Student name: Sukitha
+Regiter Number: 53
+Total Marks: 286
