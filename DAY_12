@@ -1,1 +1,16 @@
+1. ARRAYLIST 
+import java.util.*;
+public class Main{
+    public static void main (String[] args) {
+        ArrayList o = new ArrayList();
+        o.add(10);
+        o.add(20.9);
+        o.add('o');
+        o.add("Suki");
+        System.out.print(o);
+    }
+}
+O/P:
+[10, 20.9, o, Suki]
+
 
