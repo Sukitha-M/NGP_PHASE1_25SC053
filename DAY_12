@@ -97,7 +97,7 @@ public class Main {
 	}
 }
 O/P:
-2 5
+5
 6 7 45 23 87
 [6, 7, 45, 23, 87]
 [6, 90, 7, 45, 23, 87]
@@ -109,3 +109,124 @@ O/P:
 [67, 100, 54, 34, 12, 5]
 [67, 100, 54, 34, 12]
 
+6. EMPTY AND CONTAINS
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		ArrayList o = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int i = 0;i<n;i++){
+		    o.add(sc.nextInt());
+		}
+		System.out.println(o);
+		o.add(1,90);
+		System.out.println(o);
+		System.out.println(o.get(3));
+		o.set(1,100);
+		System.out.println(o);
+		o.remove(Integer.valueOf(100));
+		System.out.println(o);
+		System.out.println(o.size());
+		System.out.println(o.contains(50));
+		o.clear();
+		System.out.println(o);
+		System.out.println(o.isEmpty());
+	}
+}
+O/P:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 90, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 20, 30, 40, 50]
+5
+true
+[]
+true
+
+7. INDEX OF AND LAST INDEX OF
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		ArrayList o = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int i = 0;i<n;i++){
+		    o.add(sc.nextInt());
+		}
+		System.out.println(o);
+		o.add(1,90);
+		System.out.println(o);
+		System.out.println(o.get(3));
+		o.set(1,100);
+		System.out.println(o);
+		o.remove(Integer.valueOf(100));
+		System.out.println(o);
+		System.out.println(o.size());
+		System.out.println(o.contains(50));
+		//o.clear();
+		System.out.println(o);
+		System.out.println(o.isEmpty());
+		System.out.println(o.indexOf(30));
+		System.out.println(o.lastIndexOf(40));
+	}
+}
+O/P:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 90, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 20, 30, 40, 50]
+5
+true
+[10, 20, 30, 40, 50]
+false
+2
+3
+
+8. LINKED LIST METHOD:
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		LinkedList o = new LinkedList();
+	    o.add(10);
+	    o.add(20);
+	    System.out.println(o);
+	    o.addFirst(5);
+	    System.out.println(o);
+	    o.addLast(30);
+	    System.out.println(o);
+	    System.out.println(o.get(1));;
+	    System.out.println(o.getFirst());
+	    System.out.println(o.getLast());
+	    System.out.println(o.set(1,100));
+	    System.out.println(o.remove(2));
+	    System.out.println(o.removeFirst());
+	    System.out.println(o.removeLast());
+	    System.out.println(o.contains(100));
+	    System.out.println(o.size());
+	    o.clear();
+	    System.out.println(o);
+	    System.out.println(o.isEmpty());
+	}
+}
+O/P:
+[10, 20]
+[5, 10, 20]
+[5, 10, 20, 30]
+10
+5
+30
+10
+20
+5
+30
+true
+1
+[]
+true
