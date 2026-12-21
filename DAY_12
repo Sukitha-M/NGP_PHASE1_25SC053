@@ -334,3 +334,24 @@ Discount: 20%
 Discount amount: 1000
 Final amount: 4000
 
+11. MAXIMUM AND MINIMUM
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc =  new Scanner(System.in);
+		ArrayList<Integer> o = new ArrayList<Integer>();
+		int n = sc.nextInt();
+		for(int i =0;i<n;i++){
+		    o.add(sc.nextInt());
+		}
+		System.out.println("Maximum number: " +Collections.max(o));
+		System.out.println("Minimum number: " +Collections.min(o));
+
+	}
+}
+O/P:
+5
+12 13 45 67 90
+Maximum number: 90
+Minimum number: 12
