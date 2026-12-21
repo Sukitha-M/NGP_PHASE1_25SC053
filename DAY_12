@@ -13,4 +13,39 @@ public class Main{
 O/P:
 [10, 20.9, o, Suki]
 
+2. FROM USER FOR DIFFERENT DATATYPE
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		ArrayList o = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int i = 0;i<n;i++){
+		    o.add(sc.next());
+		}
+		System.out.print(o);
+	}
+}
+O/P:
+5
+5 hi hello c 9.8
+[5, hi, hello, c, 9.8]
 
+3. SAME INPUT BY USING GENERIC CLASS
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		ArrayList<Integer> o = new ArrayList<Integer>();
+		o.add(13);
+		o.add(2);
+		o.add(2008);
+		o.add(5);
+		o.add(8);
+		o.add(2007);
+		System.out.print(o);
+	}
+}
+O/P:
+[13, 2, 2008, 5, 8, 2007]
+
+4. 
