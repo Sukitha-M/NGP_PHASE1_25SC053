@@ -48,4 +48,32 @@ public class Main {
 O/P:
 [13, 2, 2008, 5, 8, 2007]
 
-4. 
+4. SPECIFIC INDEX AND GET,SET,REMOVE METHOD
+import java.util.*;
+public class Main {
+	public static void main (String[] args) {
+		ArrayList o = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int i = 0;i<n;i++){
+		    o.add(sc.nextInt());
+		}
+		System.out.println(o);
+		o.add(1,90);
+		System.out.println(o);
+		System.out.println(o.get(3));
+		o.set(1,100);
+		System.out.println(o);
+		o.remove(5);
+		System.out.println(o);
+	}
+}
+O/P:
+5
+67 54 34 12 5
+[67, 54, 34, 12, 5]
+[67, 90, 54, 34, 12, 5]
+34
+[67, 100, 54, 34, 12, 5]
+[67, 100, 54, 34, 12]
+
