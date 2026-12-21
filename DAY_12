@@ -196,37 +196,83 @@ public class Main {
 		LinkedList o = new LinkedList();
 	    o.add(10);
 	    o.add(20);
-	    System.out.println(o);
+	    System.out.println("Add two numbers: " +o);
 	    o.addFirst(5);
-	    System.out.println(o);
+	    System.out.println("Add element at first index: " +o);
 	    o.addLast(30);
-	    System.out.println(o);
-	    System.out.println(o.get(1));;
-	    System.out.println(o.getFirst());
-	    System.out.println(o.getLast());
-	    System.out.println(o.set(1,100));
-	    System.out.println(o.remove(2));
-	    System.out.println(o.removeFirst());
-	    System.out.println(o.removeLast());
-	    System.out.println(o.contains(100));
-	    System.out.println(o.size());
+	    System.out.println("Add element at last index: " +o);
+	    System.out.println("Get index value: " +o.get(1));;
+	    System.out.println("Get first index value: " + o.getFirst());
+	    System.out.println("Get last index value: "+o.getLast());
+	    o.set(1,100);
+	    System.out.println("Update an element at specific index: " +o);
+	    o.remove(2);
+	    System.out.println("After removing an element: " + o);
+	    o.removeFirst();
+	    System.out.println("After removing zeroth index: " +o);
+	    System.out.println("After removing last index: " +o.removeLast());
+	    System.out.println("Contains element: " +o.contains(100));
+	    System.out.println("Size of the element: " +o.size());
 	    o.clear();
-	    System.out.println(o);
-	    System.out.println(o.isEmpty());
+	    System.out.println("After clearing a element : " + o);
+	    System.out.println("Element is empty or not: " + o.isEmpty());
 	}
 }
 O/P:
-[10, 20]
-[5, 10, 20]
-[5, 10, 20, 30]
-10
+Add two numbers: [10, 20]
+Add element at first index: [5, 10, 20]
+Add element at last index: [5, 10, 20, 30]
+Get index value: 10
+Get first index value: 5
+Get last index value: 30
+Update an element at specific index: [5, 100, 20, 30]
+After removing an element: [5, 100, 30]
+After removing zeroth index: [100, 30]
+After removing last index: 30
+Contains element: true
+Size of the element: 1
+After clearing a element : []
+Element is empty or not: true
+
+9. STUDENT MARKS BY USING A LINKEDLIST
+import java.util.*;
+public class Student{
+	public static void main (String[] args) {
+		LinkedList<Integer> o = new LinkedList<Integer>();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    System.out.println("Enter " + n + "subject marks: ");
+	    for(int i = 0;i<n;i++){
+	        o.add(sc.nextInt());
+	    }
+	    int total = 0;
+	    System.out.println("Student marks: ");
+	    for(int marks: o){
+	        System.out.println(marks+ " ");
+	        
+	        total += marks;
+	    }
+	    System.out.println();
+	    double avg = (double)total/n;
+	    System.out.println("Total Marks: " +total);
+	    System.out.println("Average marks: " +avg);
+	}
+}
+O/P:
 5
-30
-10
-20
-5
-30
-true
-1
-[]
-true
+Enter 5subject marks: 
+98
+97
+96
+92
+95
+Student marks: 
+98 
+97 
+96 
+92 
+95 
+
+Total Marks: 478
+Average marks: 95.6
+
