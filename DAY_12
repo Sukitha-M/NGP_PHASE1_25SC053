@@ -276,3 +276,61 @@ Student marks:
 Total Marks: 478
 Average marks: 95.6
 
+10. DISCOUNT CALCULATOR
+import java.util.*;
+public class Main{
+	public static void main (String[] args) {
+		LinkedList<Integer> o = new LinkedList<Integer>();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    System.out.println("Enter " + n + " product price: ");
+	    for(int i = 0;i<n;i++){
+	        o.add(sc.nextInt());
+	    }
+	    int total = 0;
+	    System.out.println("Product prices: ");
+	    for(int amount:o){
+	        System.out.println(amount + " ");
+	        total += amount;
+	    }
+	    System.out.println("Total Amount: " +total);
+	    double Discount = 0;
+	    if(total < 1000){
+	         Discount = 0;
+	        System.out.println("No discount");
+	    }
+	    else if(total>= 1000 && total < 3000 ){
+	        Discount = 0.10;
+	        System.out.println("Discount: 10%");
+	    }
+	    else if(total >= 3000&& total < 5000){
+	        Discount = 0.15;
+	        System.out.println("Discount: 15%");
+	    }
+	    else if(total>=5000){
+	        Discount = 0.20;
+	        System.out.println("Discount: 20%");
+	    }
+	    System.out.println("Discount amount: " + (int)(total*(Discount)));
+	    System.out.println("Final amount: " + (int)(total - (total * Discount)));
+	}
+}
+O/P:
+5
+Enter 5 product price: 
+500
+1200
+800
+1500
+1000
+Product prices: 
+500 
+1200 
+800 
+1500 
+1000 
+Total Amount: 5000
+Discount: 20%
+Discount amount: 1000
+Final amount: 4000
+
