@@ -1,0 +1,57 @@
+1. HASHSET
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+        HashSet<Integer> hs3 = new HashSet<>();
+		hs3.add(10);
+        hs3.add(20);
+        hs3.add(30);
+        System.out.println("After adding element: " + hs3);
+        hs3.remove(10);
+        System.out.println("After removing element: " +hs3);
+        System.out.println(hs3.contains(20));
+        System.out.println(hs3.size());
+        System.out.println(hs3.isEmpty());
+        hs3.add(10);
+        hs3.add(20);
+        hs3.clear();
+        System.out.println(hs3);
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+
+        HashSet<Integer> hs2 = new HashSet<>();
+        hs2.add(20);
+        hs2.add(30);
+        hs.addAll(hs2);
+        System.out.println(hs);
+        hs.removeAll(hs2);
+        System.out.println(hs);
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs2.add(20);
+        hs2.add(30);
+        hs.retainAll(hs2);
+        System.out.println(hs);
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        Iterator<Integer> it = hs.iterator();
+        while(it.hasNext()){
+            System.out.print(it.next() +" ");
+        }
+	}
+}
+O/P:
+After adding element: [20, 10, 30]
+After removing element: [20, 30]
+true
+2
+false
+[]
+[20, 10, 30]
+[10]
+[20, 30]
+20 10 30 
