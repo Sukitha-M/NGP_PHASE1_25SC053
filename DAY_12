@@ -409,7 +409,7 @@ true
 0
 true
 
-13. VECTOR CLASS
+13. VECTOR
 import java.util.Vector;
 public class Main {
     public static void main(String[] args) {
