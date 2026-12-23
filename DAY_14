@@ -132,3 +132,22 @@ O/P:
 123
 6
 
+7. POWER OF THE GIVEN NUMBER:
+import java.util.*;
+public class Main{
+    static int isPower(int n,int p){
+        if(p == 0)
+        return 1;
+        return n*isPower(n,p-1);
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int p = sc.nextInt();
+        System.out.println(isPower(n,p));
+    }
+}
+O/P:
+2 3
+8
+
