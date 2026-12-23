@@ -658,3 +658,76 @@ false
 30 20 10
 []
 
+7. PRIORITY QUEUE 
+
+add() – Adds an element to the PriorityQueue
+offer() – Inserts an element into the PriorityQueue and returns true if successful
+peek() – Returns the highest-priority element without removing it Returns null if empty
+element() – Returns the head element without removing it Throws an exception if empty
+poll() – Removes and returns the highest-priority element Returns null if empty
+remove() – Removes and returns the highest-priority element Throws an exception if empty
+contains() – Checks whether the specified element is present
+size() – Returns the total number of elements
+isEmpty() – Checks whether the PriorityQueue is empty
+clear() – Removes all elements from the PriorityQueue
+iterator() – Returns an Iterator to traverse the elements The traversal order is not guaranteed to be sorted
+toArray() – Converts the PriorityQueue elements into an array
+addAll() – Adds all elements from another collection into the PriorityQueue
+removeAll() – Removes all elements that are also present in another collection
+retainAll() – Keeps only the common elements between two collections
+comparator() – Returns the comparator used to order elements, or null if natural ordering is used.
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            pq.add(sc.nextInt());
+        }
+        System.out.println(pq);
+        pq.offer(5);
+        System.out.println(pq);
+        System.out.println(pq.peek());
+        System.out.println(pq.element());
+        System.out.println(pq.contains(20));
+        System.out.println(pq.size());
+        System.out.println(pq.isEmpty());
+        System.out.println(pq.poll());
+        System.out.println(pq.remove());
+        System.out.println(pq);
+        Iterator<Integer> it = pq.iterator();
+        while (it.hasNext()) {
+            System.out.print(it.next() + " ");
+        }
+        System.out.println();
+        Object[] arr = pq.toArray();
+        System.out.println(Arrays.toString(arr));
+        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+        pq2.add(20);
+        pq2.add(30);
+        pq.addAll(pq2);
+        System.out.println(pq);
+        pq.removeAll(pq2);
+        System.out.println(pq);
+        pq.clear();
+        System.out.println(pq);
+    }
+}
+O/P:
+[10, 30, 20]
+[5, 10, 20, 30]
+5
+5
+true
+4
+false
+5
+10
+[20, 30]
+20 30
+[20, 30]
+[20, 30, 20, 30]
+[]
+[]
