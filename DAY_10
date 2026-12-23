@@ -7,7 +7,7 @@ class gparent {
 class father extends gparent {
 	void gen2() {
 		System.out.println("Gold");
-	}
+	} 
 }
 public class Main {
 	public static void main(String[] args) {
