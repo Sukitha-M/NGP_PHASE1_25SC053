@@ -1,0 +1,37 @@
+1. TAIL RECURSION
+import java.util.*;
+public class Main{
+    static void display(int n){
+        if(n > 0){
+	        System.out.println(n + " ");
+	        display(n-1);
+	    }
+    }
+	public static void main(String[] args) {
+	    int n = 3;
+	    display(n);
+	}
+}
+O/P:
+3 
+2 
+1 
+
+2. HEAD RECURSION
+import java.util.*;
+public class Main{
+    static void display(int n){
+        if(n > 0){
+            display(n-1);
+	        System.out.println(n + " ");
+	    }
+    }
+	public static void main(String[] args) {
+	    int n = 3;
+	    display(n);
+	}
+}
+O/P:
+1 
+2 
+3 
