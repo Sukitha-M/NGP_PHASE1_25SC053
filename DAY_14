@@ -111,3 +111,24 @@ public class Main{
 O/P:
 7
 Fibannocci series : 13
+
+6. PRODUCT OF A DIGIT:
+import java.util.*;
+public class Main{
+    static int display(int n){
+        if(n == 0)
+        return 1;
+        int res =  display(n / 10);
+        return res * (n%10);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int ans = display(n);
+	    System.out.println(ans);
+	}
+}
+O/P:
+123
+6
+
