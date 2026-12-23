@@ -35,3 +35,60 @@ O/P:
 1 
 2 
 3 
+
+3. SUM OF N NATURAL NUMBER:
+import java.util.*;
+public class Main{
+     static  int sum =0;
+    static void display(int n){
+        if(n > 0){
+	        sum += n;
+	        display(n-1);
+	    }
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    display(n);
+	    System.out.println(sum);
+	}
+}
+ANOTHER METHOD:
+import java.util.*;
+public class Main{
+    static int display(int n){
+        if(n == 0)
+        return n;
+        int res = display(n - 1);
+        return res + n;
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int ans = display(n);
+	    System.out.println(ans);
+	}
+}
+O/P:
+4
+10
+
+4. FACTORIAL BY USING RECURSION
+import java.util.*;
+public class Main{
+    static int fact(int n){
+        if(n == 0||n == 1)
+        return 1;
+        int res = n * fact(n-1);
+        return res;
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int ans = fact(n);
+	    System.out.println("Factorial : " +ans);
+	}
+}
+O/P:
+5
+Factorial : 120
