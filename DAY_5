@@ -10,7 +10,7 @@ public class Main{
             if(row==0||row==n-1||col==0||col==n-1)
             System.out.print("*");
             else
-            System.out.print(" ");
+            System.out.print(" "); 
             }
         }
     }
