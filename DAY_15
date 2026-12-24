@@ -52,3 +52,71 @@ O/P:
 5
 12 56 78 90 34
 Maximum of the array: 90
+
+3. REVERSE OF A STRING:
+import java.util.*;
+public class Main
+{
+    static int rev(int a[],int s,int e){
+        if(s>=e)
+        return 0;
+        int temp = a[s];
+        a[s] = a[e];
+        a[e]= temp;
+        return rev(a,s +1,e-1);
+    }
+    
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		for(int i = 0;i<n;i++){
+		    a[i] = sc.nextInt();
+		}
+		int s = 0;
+        int e = n-1;
+	    int r =rev(a,s,e);
+	    for(int i = 0;i<n;i++){
+		    System.out.print(a[i] + " ");
+		}
+		
+	}
+}
+O/P:
+5
+1 2 3 4 5
+5 4 3 2 1 
+
+4. MAX CONSECUTIVE ONES:
+import java.util.*;
+public class Main{
+    static int mt(int a[],int n,int m,int fm){
+        if(n == a.length)
+            return fm;
+        if(a[n] == 1){
+            m++;
+            if(m>fm)
+                fm = m;
+        }
+        else
+            m = 0;
+        if(m>fm)
+            fm = m;
+        
+        return mt(a,n+1,m,fm);
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a[] = new int[n];
+        for(int i = 0;i<n;i++){
+            a[i] = sc.nextInt();
+        }
+        int res = mt(a,0,0,0);
+        System.out.println(res);
+    }
+}
+O/P:
+6
+1 1 0 1 1 1
+3
