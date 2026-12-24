@@ -87,13 +87,13 @@ O/P:
 1 2 3 4 5
 5 4 3 2 1 
 
-4. MAX CONSECUTIVE ONES:
+4. MAX CONSECUTIVE ZEROS:
 import java.util.*;
 public class Main{
     static int mt(int a[],int n,int m,int fm){
         if(n == a.length)
             return fm;
-        if(a[n] == 1){
+        if(a[n] == 0){
             m++;
             if(m>fm)
                 fm = m;
@@ -117,6 +117,6 @@ public class Main{
     }
 }
 O/P:
-6
-1 1 0 1 1 1
-3
+5
+1 0 0 1 0
+2
