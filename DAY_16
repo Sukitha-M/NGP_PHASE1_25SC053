@@ -478,3 +478,62 @@ class Main{
         m.display();
     }
 }
+
+9. OCCURENCE OF A GIVEN DIGIT:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.prev = tail;
+            tail = n;
+        }
+    }
+    void occ(int s){
+        int c = 0;
+        if(head == null){
+            System.out.print("List is empty");
+            return;
+        }else{
+            Node tail = head;
+            while(tail != null){
+                if(tail.data == s)
+                c++;
+                tail = tail.next;
+            }
+        }
+        System.out.print(c);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i = 0;i<n;i++){
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        int s = sc.nextInt();
+        m.occ(s);
+    }
+}
+O/P:
+5
+12 12 12 3 4
+12
+3
