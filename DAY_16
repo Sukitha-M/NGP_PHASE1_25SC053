@@ -99,3 +99,60 @@ class Main{
 O/P:
 10 20 30 40 50 -1
 150
+
+3. ODD AND EVEN COUNT IN LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void count(){
+        int even = 0;
+        int odd = 0;
+        if(head == null){
+            System.out.print("List is empty");
+        }else{
+            Node tail = head;
+            while(tail != null){
+                if(tail.data % 2==0)
+                even++;
+                else
+                odd++;
+                tail = tail.next;
+            }
+        }
+        System.out.println("Even count: " +even);
+        System.out.println("Odd count: " +odd);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d != -1){
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.count();
+    }
+}
+O/P:
+1 2 3 4 5 -1
+Even count: 2
+Odd count: 3
