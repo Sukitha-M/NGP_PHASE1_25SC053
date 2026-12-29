@@ -62,7 +62,7 @@ class Main
     }
 }
 
-2. INSERT AT FRONT
+2. INSERT AT FRONT(SINGLY)
 import java.util.*;
 class Node{
     int data;
@@ -126,7 +126,7 @@ O/P:
 12
 12 1 2 3 4 5 
 
-3. INSERT AT ANY POSITION
+3. INSERT AT ANY POSITION(SINGLY)
 import java.util.*;
 class Node{
     int data;
