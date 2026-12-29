@@ -423,3 +423,91 @@ O/P:
 14 1 2 3 4 5 
 
 7. INSERT AT ANY POSITION(DOUBLY SINGLY)
+import java.util.*;
+class Node
+{
+    int data;
+    Node next,prev;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void iamp(int v, int p)
+    {
+        Node n = new Node(v);
+        if(p == 1)
+        {
+            n.next = head;
+            head.prev = n;
+            head = n;
+            tail = n;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        Node t = tail.next;
+        tail.next = n;
+        n.next = t;
+        n.prev = tail;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+            tail.next = head;
+        }
+        else
+        {
+            tail.next = n;
+            n.prev = tail;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+            while(tail!=null);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int v = x.nextInt();
+        int p = x.nextInt();
+        m.iamp(v,p);
+        m.display();
+    }
+}
+O/P:
+1 2 3 4 5 -1
+65
+3
+1 2 65 3 4 5 
