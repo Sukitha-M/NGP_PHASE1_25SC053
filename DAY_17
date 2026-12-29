@@ -1,5 +1,4 @@
 1.CIRCULAR DOUBLY LINKED LIST
-
 import java.util.*;
 class Node
 {
@@ -23,14 +22,11 @@ class Main
         {
             head=n;
             tail=n;
-            head.prev=n;
-            head.next=n;
+            tail.next = head;
         }
         else{
             tail.next=n;
             n.prev=tail;
-            n.next=head;
-            head.prev=n;
             tail=n;
         }
     }
@@ -46,21 +42,24 @@ class Main
             {
                 System.out.print(tail.data + " ");
                 tail=tail.next;
-            }while(tail!=head);
+            }while(tail!=null);
         }
     }
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
+        int d = sc.nextInt();
         Main m = new Main();
-        for(int i=0;i<n;i++)
+        while(d != -1)
         {
-            int d = sc.nextInt();
             m.insert(d);
+            d = sc.nextInt();
         }
         m.display();
     }
 }
+O/P:
+1 2 3 4 5 = -1
+1 2 3 4 5 
 
 2. INSERT AT FRONT(SINGLY)
 import java.util.*;
