@@ -304,8 +304,10 @@ class Main{
     void iap(int p,int d1){
         Node n = new Node(d1);
         if(p==1){
-            n.prev = tail;
-            tail = n;
+            n.next = head;
+            head.prev = n;
+            head=n;
+            return;
         }
         Node tail = head;
         for(int i = 1;i<p-1;i++){
